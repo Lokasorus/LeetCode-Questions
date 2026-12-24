@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1406-stone-game-iii) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1590-make-sum-divisible-by-p](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2105-watering-plants-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0893-groups-of-special-equivalent-strings](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1590-make-sum-divisible-by-p](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [3177-find-the-maximum-length-of-a-good-subsequence-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3177-find-the-maximum-length-of-a-good-subsequence-ii) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Greedy
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0079-word-search) |
 | [0765-couples-holding-hands](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0765-couples-holding-hands) |
+| [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2360-longest-cycle-in-a-graph) |
 ## Matrix
 |  |
