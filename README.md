@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1040-moving-stones-until-consecutive-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1140-stone-game-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1140-stone-game-ii) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1406-stone-game-iii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1406-stone-game-iii) |
 | [1537-get-the-maximum-score](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1537-get-the-maximum-score) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0853-car-fleet) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1040-moving-stones-until-consecutive-ii) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Bucket Sort
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0893-groups-of-special-equivalent-strings](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0893-groups-of-special-equivalent-strings) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1590-make-sum-divisible-by-p](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
 | [3177-find-the-maximum-length-of-a-good-subsequence-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3177-find-the-maximum-length-of-a-good-subsequence-ii) |
@@ -140,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0316-remove-duplicate-letters](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0316-remove-duplicate-letters) |
 | [0621-task-scheduler](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0621-task-scheduler) |
 | [0765-couples-holding-hands](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0765-couples-holding-hands) |
+| [1296-divide-array-in-sets-of-k-consecutive-numbers](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1296-divide-array-in-sets-of-k-consecutive-numbers) |
 | [1537-get-the-maximum-score](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1537-get-the-maximum-score) |
 ## Counting
 |  |
