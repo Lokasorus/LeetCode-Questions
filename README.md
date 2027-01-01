@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1590-make-sum-divisible-by-p](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2105-watering-plants-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [1201-ugly-number-iii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1201-ugly-number-iii) |
 | [1552-magnetic-force-between-two-balls](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1552-magnetic-force-between-two-balls) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Bit Manipulation
@@ -199,11 +201,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0079-word-search) |
 | [0765-couples-holding-hands](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0765-couples-holding-hands) |
 | [1743-restore-the-array-from-adjacent-pairs](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1743-restore-the-array-from-adjacent-pairs) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2360-longest-cycle-in-a-graph) |
 ## Matrix
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0079-word-search) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Trie
 |  |
 | ------- |
@@ -243,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0765-couples-holding-hands](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0765-couples-holding-hands) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2360-longest-cycle-in-a-graph) |
 | [2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2471-minimum-number-of-operations-to-sort-a-binary-tree-by-level) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
@@ -250,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0765-couples-holding-hands](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0765-couples-holding-hands) |
+| [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 ## Graph Theory
 |  |
 | ------- |
