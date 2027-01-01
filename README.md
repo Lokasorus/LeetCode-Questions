@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1970-last-day-where-you-can-still-cross](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2100-find-good-days-to-rob-the-bank) |
 | [2105-watering-plants-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2970-count-the-number-of-incremovable-subarrays-i) |
 | [3177-find-the-maximum-length-of-a-good-subsequence-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3177-find-the-maximum-length-of-a-good-subsequence-ii) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3186-maximum-total-damage-with-spell-casting) |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1140-stone-game-ii](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1140-stone-game-ii) |
 | [1590-make-sum-divisible-by-p](https://github.com/Lokasorus/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
 | [2100-find-good-days-to-rob-the-bank](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2100-find-good-days-to-rob-the-bank) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3015-count-the-number-of-houses-at-a-certain-distance-i](https://github.com/Lokasorus/LeetCode-Questions/tree/master/3015-count-the-number-of-houses-at-a-certain-distance-i) |
 ## Game Theory
 |  |
@@ -335,11 +337,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0316-remove-duplicate-letters) |
 | [0853-car-fleet](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0853-car-fleet) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0316-remove-duplicate-letters) |
 | [0853-car-fleet](https://github.com/Lokasorus/LeetCode-Questions/tree/master/0853-car-fleet) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/Lokasorus/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 ## Binary Indexed Tree
 |  |
 | ------- |
